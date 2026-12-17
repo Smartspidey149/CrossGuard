@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./crossguard-banner.png"
+  <img src="./CrossGuard%20Road%20Safety%20Intelligence%20Banner.png"
        alt="CrossGuard - Road Safety Intelligence System"
        width="100%">
 </p>
