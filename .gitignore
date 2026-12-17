@@ -35,3 +35,6 @@ desktop.ini
 .env
 .env.*
 !.env.example
+
+# Local demo and test footage
+demo_assets/
