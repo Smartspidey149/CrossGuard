@@ -94,6 +94,18 @@ appropriate current-limiting resistors. Use a suitable transistor/driver if the
 buzzer load exceeds an Arduino pin's safe current; do not drive a high-current
 buzzer directly from a digital pin.
 
+<h3>Arduino Hardware Setup</h3>
+
+<p align="center">
+  <img src="docs/images/IMG_20261217_190035729.jpg" width="48%">
+  <img src="docs/images/IMG_20261217_190042066.jpg" width="48%">
+</p>
+
+<p align="center">
+  <img src="docs/images/IMG_20261217_190050310.jpg" width="48%">
+  <img src="docs/images/IMG_20261217_190056568.jpg" width="48%">
+</p>
+
 ## Outputs
 
 Each analysis run creates a unique session directory:
