@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="crossguard-banner.png" 
+       alt="CrossGuard - Road Safety Intelligence System"
+       width="100%">
+</p>
+
+
 # CrossGuard — Road Safety Intelligence
 
 CrossGuard is a local, experimental desktop prototype for visualising road-user
